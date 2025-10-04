@@ -1,0 +1,11 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: MongoDB-SpringBoot
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: testdb
+
